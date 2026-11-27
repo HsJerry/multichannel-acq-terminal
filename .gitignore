@@ -1,0 +1,11 @@
+Objects/
+Listings/
+DebugConfig/
+RTE/
+*.uvguix.*
+*.uvoptx
+*.o
+*.d
+*.axf
+*.hex
+*.lst
